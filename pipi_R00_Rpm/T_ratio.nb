@@ -1,0 +1,145 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      4100,        137]
+NotebookOptionsPosition[      3602,        119]
+NotebookOutlinePosition[      4016,        136]
+CellTagsIndexPosition[      3973,        133]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"ClearAll", "[", "\"\<Global`*\>\"", "]"}], ";"}], 
+  "\[IndentingNewLine]"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"baseDir", "=", 
+    RowBox[{"ParentDirectory", "@", 
+     RowBox[{"NotebookDirectory", "[", "]"}]}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\n", 
+ RowBox[{
+  RowBox[{"Get", "@", 
+   RowBox[{"FileNameJoin", "[", 
+    RowBox[{"{", 
+     RowBox[{"baseDir", ",", "\"\<inputs.wl\>\""}], "}"}], "]"}]}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"Get", "@", 
+    RowBox[{"FileNameJoin", "[", 
+     RowBox[{"{", 
+      RowBox[{"baseDir", ",", "\"\<parameters.wl\>\""}], "}"}], "]"}]}], 
+   ";"}], "\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"--", 
+     RowBox[{"--", 
+      RowBox[{"--", 
+       RowBox[{"--", "Calculate"}]}]}]}], " ", "the", " ", "Center", " ", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       RowBox[{"Value", "--"}], "--"}], "--"}], "--"}]}], "*)"}]}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"TR0", "=", 
+    RowBox[{"TBd0", "/", "TBp0"}]}], ";"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"--", 
+     RowBox[{"--", 
+      RowBox[{"--", 
+       RowBox[{"--", "Uncertainty"}]}]}]}], " ", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       RowBox[{"Propogation", "--"}], "--"}], "--"}], "--"}]}], "*)"}]}], "\n", 
+ RowBox[{
+  RowBox[{"dTrdTBp", "=", 
+   RowBox[{"1", "/", "TBp0"}]}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"dTrdTBd", "=", 
+    RowBox[{
+     RowBox[{"-", "TBd0"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"TBp0", "^", "2"}], ")"}]}]}], ";"}], "\[IndentingNewLine]"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"TRErr", "=", 
+    RowBox[{"Sqrt", "[", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"dTrdTBp", "*", "TBpErr"}], ")"}], "^", "2"}], "+", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"dTrdTBd", "*", "TBdErr"}], ")"}], "^", "2"}]}], "]"}]}], 
+   ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Export", "[", 
+   RowBox[{
+    RowBox[{"FileNameJoin", "[", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"NotebookDirectory", "[", "]"}], ",", "\"\<TR.mx\>\""}], "}"}],
+      "]"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"TR0", ",", "TRErr"}], "}"}]}], "]"}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{"1", "/", "TR0"}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.978764522376938*^9, 3.9787645242665195`*^9}, {
+  3.978764988760849*^9, 3.9787650380985756`*^9}, {3.978765080524849*^9, 
+  3.978765107072958*^9}, {3.9787652216598015`*^9, 3.978765231303974*^9}, {
+  3.978766923031126*^9, 3.978766944693489*^9}, {3.981261627642359*^9, 
+  3.981261634480688*^9}},
+ CellLabel->
+  "In[951]:=",ExpressionUUID->"92059b82-5d44-3f40-9844-a128c3cf3f5f"],
+
+Cell[BoxData["1.079762689518787`"], "Output",
+ CellChangeTimes->{{3.981261629544277*^9, 3.9812616362098618`*^9}},
+ CellLabel->
+  "Out[960]=",ExpressionUUID->"5714a882-f08a-5743-8284-7ced5eba00e3"]
+}, Open  ]]
+},
+WindowSize->{1141.2, 640.8},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"14.3 for Microsoft Windows (64-bit) (2025\:5e747\:67088\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"4cc95a45-e84a-f941-9900-14ffb5678a16"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 2811, 89, 487, "Input",ExpressionUUID->"92059b82-5d44-3f40-9844-a128c3cf3f5f"],
+Cell[3390, 113, 196, 3, 51, "Output",ExpressionUUID->"5714a882-f08a-5743-8284-7ced5eba00e3"]
+}, Open  ]]
+}
+]
+*)
+
